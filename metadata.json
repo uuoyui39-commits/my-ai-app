@@ -1,0 +1,6 @@
+{
+  "name": "فيزياء الدهاجي",
+  "description": "منصة الأستاذ أحمد الدهاجي التعليمية لفيزياء السادس الإعدادي في العراق",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
